@@ -78,9 +78,9 @@ SMOKE_MODEL=glm-5.3-flash
 SMOKE_ROUTE=zai:glm-5.3-flash
 SMOKE_EFFORT=max
 SEMGREP_REGISTRY_CONFIG=p/javascript
-# Security floors: carry the November 2026 Node.js CVE fixes and pnpm's
+# Security floors: carry the December 2026 Node.js CVE fixes and pnpm's
 # minimumReleaseAge/trustPolicy bypass and undici fixes.
-NODE_MIN_VERSION=24.22.3
+NODE_MIN_VERSION=24.24.0
 PNPM_MIN_VERSION=12.22.0
 # Minimum versions: the releases these flags and rule sets were verified with.
 SHELLCHECK_MIN_VERSION=0.10.0
